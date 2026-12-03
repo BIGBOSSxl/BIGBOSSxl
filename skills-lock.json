@@ -7,6 +7,13 @@
       "source": "addyosmani/agent-skills",
       "sourceType": "github"
     },
+    "obsidian-notes-creator": {
+      "commit": "5e402fd56291b08fd364b9883341597ebde8990f",
+      "computedHash": "552797d614462739e5bd9fa27eb03b964ed4fe896a2a81588b8239901e956463",
+      "skillPath": "skills/obsidian-notes-creator/SKILL.md",
+      "source": "szeyu/vibe-study-skills",
+      "sourceType": "github"
+    },
     "token-budget-advisor": {
       "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
       "computedHash": "6f6bfc9a7c14e3aac678a2050dad269eff6bb39f7c09971616e040fee428990e",
